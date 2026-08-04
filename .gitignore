@@ -1,0 +1,35 @@
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+error_log
+
+# Cache
+.cache/
+tmp/
+
+# Composer
+vendor/
+composer.lock
+
+# Database
+*.sqlite
+*.db
+
+# IDE specific
+.project
+.classpath
+.settings/
